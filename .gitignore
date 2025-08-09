@@ -1,0 +1,10 @@
+# Python bytecode cache folders
+__pycache__/
+
+# Individual compiled files
+*.pyc
+*.pyo
+*$py.class
+
+# pytest cache
+.pytest_cache/

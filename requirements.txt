@@ -1,0 +1,27 @@
+# Core scientific stack
+numpy>=1.23
+scipy>=1.10
+pandas>=1.5
+scikit-learn>=1.2
+
+# Plotting & visualization
+matplotlib>=3.7
+seaborn>=0.12
+networkx>=3.0
+graphviz>=0.21
+graphviz-py>=1.0.8
+
+# Jupyter notebooks
+jupyterlab>=3.6
+
+# Extra utilities
+pyyaml>=6.0
+tqdm>=4.65
+
+# For testing
+pytest>=8.4.1
+
+# Optional for extra kNN/distance functions
+scikit-learn-extra>=0.3
+
+
